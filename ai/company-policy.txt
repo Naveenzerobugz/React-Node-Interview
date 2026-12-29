@@ -1,0 +1,16 @@
+DEMO COMPANY POLICY — fictional data for learning RAG, not a real company policy.
+
+ANNUAL LEAVE
+Full-time employees receive 18 days of annual leave per calendar year. Leave requires manager approval in the internal employee portal. Up to five unused annual leave days can be carried forward.
+
+SICK LEAVE
+Employees receive 10 days of sick leave each year. For absences longer than two consecutive working days, a medical certificate is required.
+
+REMOTE WORK
+Eligible employees may work remotely up to two days per week after manager approval. Teams may agree on different office days based on operational needs.
+
+EXPENSE REIMBURSEMENT
+Expense claims must be submitted within 30 days of purchase, including a valid receipt. Finance reviews claims before reimbursement.
+
+TRAINING
+Each full-time employee has five paid training days per year. Training applications require approval from the reporting manager.

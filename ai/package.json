@@ -1,0 +1,26 @@
+{
+  "name": "interview-ai-langchain-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "gen-ai": "node gen-ai.js",
+    "ai-agent": "node ai-agent.js",
+    "agentic-ai": "node agentic-ai.js",
+    "rag": "node rag.js",
+    "test": "node --test *.test.js",
+    "check": "node --check gen-ai.js && node --check ai-agent.js && node --check agentic-ai.js && node --check rag.js && node --check model.js && node --check jobs.js && node --check job-tools.js"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.0",
+    "@langchain/core": "^1.0.0",
+    "@langchain/openai": "^1.0.0",
+    "@langchain/textsplitters": "^1.0.0",
+    "dotenv": "^16.6.0",
+    "langchain": "^1.0.0",
+    "zod": "^4.1.0"
+  }
+}
